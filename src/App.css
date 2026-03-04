@@ -1,0 +1,141 @@
+/* Reset & Body */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass Card */
+.glassCard {
+  width: 90%;
+  max-width: 650px;
+  padding: 40px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.2);
+  color: #fff;
+  text-align: center;
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glassCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 60px rgba(0, 255, 255, 0.4);
+}
+
+/* Title */
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #00fff7;
+  text-shadow: 0 0 10px #00fff7;
+}
+
+/* Quiz Card Layout */
+.quizCard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Question */
+.question {
+  font-size: 1.4rem;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 0 5px #00fff7;
+}
+
+/* Options Container */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;   /* Proper spacing between options */
+}
+
+/* Option Buttons */
+.options button {
+  padding: 12px 25px;
+  border-radius: 12px;
+  border: 1px solid #00fff7;
+  background: rgba(0, 255, 247, 0.1);
+  color: #00fff7;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 247, 0.2);
+}
+
+.options button:hover {
+  background: #00fff7;
+  color: #0f2027;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00fff7;
+}
+
+/* Result Button */
+.quizCard button {
+  padding: 12px 25px;
+  border-radius: 12px;
+  border: none;
+  background: #00fff7;
+  color: #0f2027;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px #00fff7;
+}
+
+.quizCard button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00fff7;
+}
+
+/* Progress Bar */
+.progressBarContainer {
+  width: 100%;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  width: 0%;
+  background: #00fff7;
+  transition: width 0.3s ease;
+}
+
+/* Timer */
+.timer {
+  font-size: 1rem;
+  color: #00fff7;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-shadow: 0 0 5px #00fff7;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .glassCard {
+    padding: 25px;
+  }
+
+  .question {
+    font-size: 1.2rem;
+  }
+
+  .options button {
+    padding: 10px 15px;
+    font-size: 0.9rem;
+  }
+}
